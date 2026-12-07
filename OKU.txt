@@ -1,0 +1,23 @@
+HTML / CSS / JavaScript sürümü
+
+Kullanım
+1. ZIP dosyasını bir klasöre çıkartın.
+2. index.html dosyasını tarayıcınızda açın.
+
+Dosyalar
+- index.html: Sayfa içeriği ve SVG simgeleri
+- style.css: Görünüm, mobil düzen ve erişilebilirlik stilleri
+- script.js: Hizmet arama, paylaşma, bildirimler ve erişilebilirlik kontrolleri
+- brand.png, emblem.png, footer-organizations.png, pattern.svg: Görseller
+
+React, Vite, npm kurulumu veya derleme gerekmez. Dosyaları aynı klasörde tutun.
+
+Orijinal projedeki bağlantılar devre dışı bırakılmıştır; bu davranış korunmuştur.
+Hızlı Çözüm, güvenlik ve profil açılır menü içerikleri kaynak projede yorum
+satırında olduğu için bu sürümde de gösterilmez.
+Paylaş düğmesi, panoya kopyalama kullanılamadığında bağlantıyı bildirimde gösterir.
+
+Doğrulama: JavaScript sözdizimi; Türkçe arama, arama temizleme, erişilebilirlik,
+iletişim kutusu, paylaşım ve bildirim davranışları için DOM benzetimi;
+HTML yapısı, SVG içerikleri ve yerel dosya bağlantıları kontrol edildi.
+Tarayıcı başlatılamadığı için görsel ve gerçek tarayıcı kontrolü yapılamadı.

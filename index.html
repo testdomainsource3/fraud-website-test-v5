@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HTML, CSS ve JavaScript ile hazırlanmış e-Devlet kurum sayfası arayüz çalışması.">
+  <title>e-Devlet Kapısı — Arayüz Çalışması</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+      <header class="topbar">
+        <div class="topbar-inner">
+          <a role="link" aria-disabled="true" tabindex="0"
+            class="brand"
+            aria-label="Türkiye.gov.tr ana sayfa"
+          >
+            <img src="./brand.png" alt="türkiye.gov.tr — Devletin Kısayolu" />
+          </a>
+          <nav aria-label="Üst menü">
+            <div class="nav-item">
+              <button
+                class="nav-button"
+                data-action="help"
+                aria-expanded="false"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="18" height="18">
+        <path d="M3 4h18v13H10l-5 4v-4H3Z" />
+        <path d="M7 8h10M7 12h7" />
+      </svg>
+                <span>Hızlı Çözüm</span>
+              </button>
+              
+            </div>
+            <div class="nav-item">
+              <button
+                class="nav-button"
+                aria-label="Güvenlik seçenekleri"
+                data-action="security"
+                aria-expanded="false"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="18" height="18">
+        <circle cx="15" cy="7" r="4" />
+        <path d="m12 10-9 11v-5h3v-3h3" />
+      </svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="12"  height="18"><path d="m7 10 5 5 5-5" /></svg>
+              </button>
+              
+            </div>
+            <button
+              class="nav-button shortcuts"
+              aria-label="Favori hizmetleri göster"
+              data-action="shortcuts"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="18" height="18">
+        <rect x="2" y="5" width="20" height="14" rx="1" />
+        <circle cx="8" cy="10" r="2" />
+        <path d="M5 16c0-4 6-4 6 0m3-7h5m-5 4h5" />
+      </svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="18" height="18"><path d="m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1Z" /></svg>
+            </button>
+            <div class="search-box">
+              <input
+                aria-label="Hizmet ara"
+                placeholder="Nasıl yardım edebilirim?"
+               
+               
+              />
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="18" height="18">
+        <circle cx="10" cy="10" r="6.5" />
+        <path d="m15 15 6 6" />
+      </svg>
+            </div>
+            <div class="nav-item">
+              <button
+                class="profile"
+                data-action="profile"
+                aria-expanded="false"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14"  height="18">
+        <circle cx="12" cy="7" r="3" />
+        <path d="M6 21v-4a6 6 0 0 1 12 0v4Z" />
+      </svg>
+                <span>ZEYNEP</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="13"  height="18"><path d="m7 10 5 5 5-5" /></svg>
+              </button>
+              
+            </div>
+          </nav>
+        </div>
+      </header>
+      <div class="page">
+        <nav class="breadcrumbs" aria-label="Sayfa konumu">
+          <a role="link" aria-disabled="true" tabindex="0"
+            aria-label="Ana sayfa"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="20" height="20">
+        <path d="m2 10 10-8 10 8M5 9v12h5v-7h4v7h5V9" />
+      </svg>
+          </a>
+          <span class="separator">›</span>
+          <a role="link" aria-disabled="true" tabindex="0">
+            Kurumlar
+          </a>
+          <span class="separator">›</span>
+          <span aria-current="page">e-Devlet Kapısı</span>
+        </nav>
+        <main class="institution">
+          <div class="institution-header">
+            <div class="institution-title">
+              <img src="./emblem.png" alt="" />
+              <span>e-Devlet Kapısı</span>
+            </div>
+            <button class="share-button" data-action="share">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="18" height="18">
+        <circle cx="18" cy="5" r="3" />
+        <circle cx="5" cy="12" r="3" />
+        <circle cx="18" cy="19" r="3" />
+        <path d="m8 11 7-5M8 13l7 5" />
+      </svg>
+              <span>Paylaş</span>
+            </button>
+          </div>
+          <div class="columns">
+            <aside class="sidebar">
+              <div class="side-section intro">
+                Bu sayfada yer alan hizmetler e-Devlet Kapısı tarafından
+                e-Devlet Kapısı altyapısı üzerinden sunulmaktadır.
+              </div>
+              <div class="side-section website">
+                <span>Web Sayfası</span>
+                <a role="link" aria-disabled="true" tabindex="0">
+                  https://www.turkiye.gov.tr
+                </a>
+              </div>
+              <div class="side-section cimer">
+                Cumhurbaşkanlığı İletişim Merkezi (CİMER) aracılığıyla kamu
+                kurumlarına dilekçe hakkı kapsamında istek ve şikâyetlerinizi
+                gönderebilir veya bilgi edinme hakkı kapsamında kamu
+                kurumlarından bilgi talebinde bulunabilirsiniz. Ayrıca aldığınız
+                hizmet sonrası kamu kurum veya personeline teşekkür
+                mesajlarınızı iletilebilir ve politika önerileri sunarak
+                yönetime katılabilirsiniz.
+              </div>
+            </aside>
+            <section class="content" aria-labelledby="services-heading">
+              <h1 id="services-heading">
+                e-Devlet Kapısı Üzerinden Sunulan Hizmetler
+              </h1>
+              <ul class="service-list">
+<li><a role="link" aria-disabled="true" tabindex="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16">
+        <path d="M20 10a8 8 0 0 0-14-5L3 8m0-5v5h5M4 14a8 8 0 0 0 14 5l3-3m0 5v-5h-5" />
+      </svg><span>Araçlarım</span></a></li>
+<li><a role="link" aria-disabled="true" tabindex="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16">
+        <path d="M20 10a8 8 0 0 0-14-5L3 8m0-5v5h5M4 14a8 8 0 0 0 14 5l3-3m0 5v-5h-5" />
+      </svg><span>Araçlarım (Tüzel Kişi)</span></a></li>
+<li><a role="link" aria-disabled="true" tabindex="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16">
+        <path d="M20 10a8 8 0 0 0-14-5L3 8m0-5v5h5M4 14a8 8 0 0 0 14 5l3-3m0 5v-5h-5" />
+      </svg><span>Çalışma Hayatım</span></a></li>
+<li><a role="link" aria-disabled="true" tabindex="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16">
+        <path d="M20 10a8 8 0 0 0-14-5L3 8m0-5v5h5M4 14a8 8 0 0 0 14 5l3-3m0 5v-5h-5" />
+      </svg><span>e-Tebligatlarım</span></a></li>
+<li><a role="link" aria-disabled="true" tabindex="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16">
+        <path d="M20 10a8 8 0 0 0-14-5L3 8m0-5v5h5M4 14a8 8 0 0 0 14 5l3-3m0 5v-5h-5" />
+      </svg><span>İkametgâhım (Adrese Bağlı Hizmetler)</span></a></li>
+<li><a role="link" aria-disabled="true" tabindex="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16">
+        <path d="M20 10a8 8 0 0 0-14-5L3 8m0-5v5h5M4 14a8 8 0 0 0 14 5l3-3m0 5v-5h-5" />
+      </svg><span>Özel Sigortalarım</span></a></li>
+<li><a role="link" aria-disabled="true" tabindex="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16">
+        <path d="M20 10a8 8 0 0 0-14-5L3 8m0-5v5h5M4 14a8 8 0 0 0 14 5l3-3m0 5v-5h-5" />
+      </svg><span>Vâris Hizmetleri</span></a></li>
+<li class="empty" hidden>Aramanıza uygun hizmet bulunamadı. <button type="button" data-action="clear-search">Aramayı temizle</button></li>
+              </ul>
+              <section class="contact" aria-labelledby="contact-heading">
+                <h2 id="contact-heading">İletişim Bilgileri</h2>
+                <dl>
+                  <div>
+                    <dt>Kurum Adı</dt>
+                    <dd>e-Devlet Kapısı</dd>
+                  </div>
+                  <div>
+                    <dt>Web Sayfası</dt>
+                    <dd>
+                      <a role="link" aria-disabled="true" tabindex="0">
+                        https://www.turkiye.gov.tr
+                      </a>
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>Tel</dt>
+                    <dd>
+                      <a role="link" aria-disabled="true" tabindex="0" class="phone">
+                        160
+                      </a>
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>Adres</dt>
+                    <dd>
+                      T.C. Cumhurbaşkanlığı Çankaya Yerleşkesi Ziaur Rahman Cad.
+                      06550 ÇANKAYA / ANKARA - TÜRKİYE
+                    </dd>
+                  </div>
+                </dl>
+              </section>
+            </section>
+          </div>
+        </main>
+      </div>
+<footer class="site-footer" aria-label="Sayfa alt bilgisi">
+      <div class="footer-inner">
+        <div class="footer-grid">
+<section class="footer-group"><h2>e-Devlet Kapısı</h2><ul><li><a role="link" aria-disabled="true" tabindex="0">English</a></li><li><a role="link" aria-disabled="true" tabindex="0">Hakkımızda</a></li><li><a role="link" aria-disabled="true" tabindex="0">Yasal Bildirim</a></li><li><a role="link" aria-disabled="true" tabindex="0">KVKK Aydınlatma Yükümlülüğü</a></li><li><a role="link" aria-disabled="true" tabindex="0">Gizlilik ve Kullanım Politikalarımız</a></li><li><a role="link" aria-disabled="true" tabindex="0">DETSİS</a></li><li><a role="link" aria-disabled="true" tabindex="0">Kurumsal Kimlik</a></li></ul></section><section class="footer-group"><h2>e-Hizmetler</h2><ul><li><a role="link" aria-disabled="true" tabindex="0">Sık Kullanılan Hizmetler</a></li><li><a role="link" aria-disabled="true" tabindex="0">Yeni Eklenen Hizmetler</a></li><li><a role="link" aria-disabled="true" tabindex="0">Kurum Hizmetleri</a></li></ul></section><section class="footer-group"><h2>Yardım</h2><ul><li><a role="link" aria-disabled="true" tabindex="0">Genel Yardım</a></li><li><a role="link" aria-disabled="true" tabindex="0">Sıkça Sorulanlar</a></li><li><a role="link" aria-disabled="true" tabindex="0">Güvenliğiniz İçin</a></li><li><a role="link" aria-disabled="true" tabindex="0">Help For Non-Citizens</a></li></ul></section>
+          <div class="footer-support">
+            <section class="support-card" aria-label="Destek kanalları">
+              <div class="support-heading">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" >
+        <circle cx="12" cy="12" r="10" />
+        <circle cx="12" cy="12" r="5" />
+        <path d="m5 5 3.5 3.5m7 7L19 19M5 19l3.5-3.5m7-7L19 5" />
+        <rect x="2" y="2" width="20" height="20" rx="7" />
+      </svg>
+                <p>
+                  <strong>Yardım mı lazım?</strong> Aşağıdaki yöntemleri
+                  kullanarak bizimle iletişime geçebilirsiniz.
+                </p>
+              </div>
+              <ul>
+                <li>
+                  <a role="link" aria-disabled="true" tabindex="0">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" >
+        <path d="M2 4h16v12H8l-4 4v-4H2Zm18 4h2v12h-4l-3 2" />
+        <path d="M6 8h1m3 0h1m3 0h1" />
+      </svg>
+                    Hızlı Çözüm Merkezi
+                  </a>
+                </li>
+                <li>
+                  <a role="link" aria-disabled="true" tabindex="0">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" >
+        <rect x="2" y="5" width="20" height="14" rx="1" />
+        <path d="m2 5 10 9L22 5" />
+      </svg>
+                    Bize Yazın
+                  </a>
+                </li>
+                <li>
+                  <a role="link" aria-disabled="true" tabindex="0">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M8 3 4 2 2 6c1 8 8 15 16 16l4-2-1-4-5-2-2 3c-3-1-6-4-7-7l3-2Z" /></svg>
+                    e-Devlet Çağrı Merkezi
+                  </a>
+                </li>
+                <li>
+                  <a role="link" aria-disabled="true" tabindex="0">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" >
+        <path d="M5 18c2-2 2-5 5-5s2 5 5 4 0-8 3-11M7 6c3-5 10-4 10 0 0 3-4 5-5 8l-2 6M4 22 21 2" />
+      </svg>
+                    Engelsiz Çağrı Merkezi
+                  </a>
+                </li>
+              </ul>
+            </section>
+            <nav class="social-card" aria-label="Sosyal medya">
+              <a role="link" aria-disabled="true" tabindex="0">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M14 22V13h3l1-4h-4V6c0-2 2-2 4-2V1h-4c-4 0-5 3-5 6v2H6v4h3v9Z" /></svg>
+                Facebook
+              </a>
+              <a role="link" aria-disabled="true" tabindex="0">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="m4 3 16 18h-4L2 3Zm16 0L4 21" /></svg>
+                Twitter
+              </a>
+              <a role="link" aria-disabled="true" tabindex="0">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" >
+        <rect x="2" y="5" width="20" height="14" rx="4" />
+        <path d="m10 9 5 3-5 3Z" />
+      </svg>
+                Youtube
+              </a>
+              <a role="link" aria-disabled="true" tabindex="0">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" >
+        <rect x="3" y="3" width="18" height="18" rx="5" />
+        <circle cx="12" cy="12" r="4" />
+        <circle cx="17" cy="7" r=".8" />
+      </svg>
+                Instagram
+              </a>
+            </nav>
+          </div>
+<section class="footer-group"><h2>Bize Ulaşın</h2><ul><li><a role="link" aria-disabled="true" tabindex="0">İletişim</a></li><li><a role="link" aria-disabled="true" tabindex="0">CİMER Başvurusu</a></li></ul></section>
+          <section class="footer-group accessibility">
+            <h2>Erişilebilirlik</h2>
+            <ul>
+              <li>
+                <button data-action="plain" aria-pressed="false">
+                  Salt Metin Görünümü
+                </button>
+              </li>
+              <li>
+                <button data-action="focus" aria-pressed="false">
+                  Daha Belirgin Odaklama
+                </button>
+              </li>
+              <li>
+                <button
+                  data-action="open-shortcuts"
+                  aria-haspopup="dialog"
+                >
+                  Klavye Kısayolları
+                </button>
+              </li>
+              <li>
+                <a role="link" aria-disabled="true" tabindex="0">Site Haritası</a>
+              </li>
+            </ul>
+          </section>
+        </div>
+        <div class="footer-credits">
+          <img
+            src="./footer-organizations.png"
+            alt="T.C. Cumhurbaşkanlığı Siber Güvenlik Başkanlığı ve Türksat"
+          />
+          <p>
+            e-Devlet Kapısı’nın kurulması ve yönetilmesi görevi 
+            <strong>T.C. Cumhurbaşkanlığı Siber Güvenlik Başkanlığı</strong> 
+            tarafından yürütülmekte olup, sistemin geliştirilmesi ve işletilmesi 
+            <strong>Türksat A.Ş.</strong> tarafından yapılmaktadır.
+          </p>
+        </div>
+        <p class="footer-copyright">
+          © 2026 Tüm Hakları Saklıdır. 
+          <a role="link" aria-disabled="true" tabindex="0">
+            Gizlilik, Kullanım ve Telif Hakları
+          </a> 
+          bildiriminde belirtilen kurallar çerçevesinde hizmet sunulmaktadır.
+        </p>
+      </div>
+      <button
+        class="back-to-top"
+        aria-label="Sayfanın başına dön"
+        data-action="back-to-top"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="m5 15 7-7 7 7" /></svg>
+      </button>
+<div class="footer-dialog-overlay" id="shortcut-overlay" hidden>
+  <section class="footer-dialog" role="dialog" aria-modal="true" aria-labelledby="shortcut-title">
+    <h2 id="shortcut-title">Klavye Kısayolları</h2>
+    <p><kbd>Tab</kbd> Sonraki bağlantı veya düğmeye geçer.</p>
+    <p><kbd>Shift + Tab</kbd> Önceki öğeye geçer.</p>
+    <p><kbd>Enter</kbd> Seçili bağlantıyı veya düğmeyi açar.</p>
+    <p><kbd>Home</kbd> Sayfanın başına gider.</p>
+    <button type="button" data-action="close-shortcuts">Kapat</button>
+  </section>
+</div></footer><div class="toast" id="notice" role="status" hidden><span></span><button type="button" aria-label="Bildirimi kapat" data-action="close-notice">×</button></div>
+</body>
+</html>
